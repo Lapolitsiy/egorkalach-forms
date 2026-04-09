@@ -1,0 +1,73 @@
+/* Общие стили для страницы */
+body {
+    font-family: system-ui, sans-serif;  /* Современный системный шрифт */
+    margin: 20px;                         /* Отступы от краёв экрана */
+    background: #f5f7fa;                  /* Светло-серый фон */
+}
+
+/* Стили для форм */
+form {
+    background: #fff;                     /* Белый фон формы */
+    padding: 20px;                        /* Внутренние отступы */
+    border-radius: 8px;                   /* Скруглённые углы (8 пикселей) */
+    max-width: 400px;                     /* Максимальная ширина формы */
+    margin: 0 auto 20px;                  /* Центрирование + отступ снизу */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Лёгкая тень */
+}
+
+/* Метки (label) */
+label {
+    display: block;                       /* Каждый label с новой строки */
+    margin: 10px 0 5px;                   /* Отступы: сверху 10px, снизу 5px */
+    font-weight: 500;                     /* Полужирный текст */
+}
+
+/* Поля ввода */
+input, select {
+    width: 100%;                          /* Ширина на всю форму */
+    padding: 8px;                         /* Внутренний отступ */
+    border: 1px solid #ddd;               /* Серая рамка */
+    border-radius: 4px;                   /* Скруглённые углы */
+    box-sizing: border-box;               /* Чтобы padding не увеличивал ширину */
+}
+
+/* Кнопки */
+button {
+    background: #3498db;                  /* Синий цвет */
+    color: #fff;                          /* Белый текст */
+    border: none;                         /* Без рамки */
+    padding: 10px 20px;                   /* Отступы внутри кнопки */
+    border-radius: 4px;                   /* Скругление */
+    cursor: pointer;                      /* Курсор-рука при наведении */
+    margin-top: 10px;                     /* Отступ сверху */
+}
+
+button:hover {
+    background: #2980b9;                  /* Темнее при наведении */
+}
+
+/* Блок с результатом */
+.result {
+    background: #e8f6f3;                  /* Светло-зелёный фон */
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+    border-left: 4px solid #1abc9c;       /* Зелёная полоса слева */
+}
+
+/* Ошибки */
+.error {
+    color: #e74c3c;                       /* Красный цвет текста */
+    font-weight: bold;
+}
+
+/* Сетка для калькулятора */
+.calc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;       /* Две колонки одинаковой ширины */
+    gap: 10px;                            /* Расстояние между элементами */
+}
+
+.calc-grid input {
+    grid-column: span 2;                  /* Поля ввода на всю ширину (2 колонки) */
+}
